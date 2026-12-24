@@ -432,7 +432,7 @@ impl AdsTool {
         card(ui, |ui| {
             ui.set_width(ui.available_width());
             ui.label("Windows muestra publicidad y sugerencias en varios sitios. Aquí puedes quitarlas. Solo afecta a tu usuario y se puede deshacer.");
-            ui.with_layout(egui::Layout::left_to_right(egui::Align::Center), |ui| {
+            ui.horizontal(|ui| {
                 ui.label(RichText::new(format!("{} de {} quitados", blocked, tweaks::TWEAKS.len())).strong());
                 if widgets::primary(ui, "🚫 Quitar todos los anuncios", blocked < tweaks::TWEAKS.len()) {
                     let mut err = None;

@@ -1,4 +1,6 @@
-# Barrendero
+# Manual de Barrendero
+
+**Castellano** · [English](MANUAL.en.md) · [Volver a la portada](README.md)
 
 Limpiador y optimizador de Windows hecho a medida: sin anuncios, sin telemetría y sin instalador.
 Es un único archivo: **Barrendero.exe** (doble clic para abrirlo). Vale para cualquier PC con Windows 10 u 11 de 64 bits:
@@ -16,7 +18,7 @@ de una vez) y acciones rápidas (vaciar papelera, liberar RAM, vaciar DNS, crear
   `cache\pipelines`), instaladores de controladores.
 - Navegadores: Chrome, Edge, Brave, Vivaldi, Opera, Opera GX y Firefox (caché, historial, cookies, sesión…).
 - Aplicaciones: Discord, Steam (incluida la caché de sombreadores de cada biblioteca), Epic, Riot, Battle.net, Teams,
-  VS Code, Spotify, OBS, Java, Logitech G HUB, npm, pip, NuGet, Gradle, Bun, Yarn, uv, Cargo, Go, Unreal; instaladores
+  VS Code, Spotify, OBS, Java, Logitech G HUB, npm, pip, NuGet, Gradle, Bun, Yarn, uv, Cargo, Go, Scoop, Unreal; instaladores
   de actualizaciones ya usados y caché de otras aplicaciones (Electron).
 - Carpetas personalizadas y exclusiones (en *Opciones*), y botón *Excluir* en la lista de archivos.
 - Cookies a conservar (en *Opciones*): al limpiar cookies se mantienen las de las webs que elijas.
@@ -59,11 +61,13 @@ sin marcar para revisarlas una a una.
   siempre en otra unidad. En SSD, lo borrado suele perderse pronto por TRIM.
 - Clonar e imágenes: disco → imagen .img, imagen → disco y disco → disco, con verificación y saltando sectores dañados.
   El disco de Windows no se clona en caliente: para él está *Copia del sistema* (imagen de Windows con wbadmin).
+
 ## Dónde guarda sus datos
 
 `%APPDATA%\Barrendero` (antes `Limpiador`, se traslada sola): configuración (`config.json`), copias del registro y registro de limpiezas automáticas.
 
 ## Compilar
 
-Doble clic en `compilar.bat`. Usa las herramientas comunes de `Escritorio\herramientas` (Rust, cargo y MinGW;
-ver su `LEEME.md`). Pruebas de solo lectura: `cargo test --release -- --nocapture`.
+Doble clic en `compilar.bat`. Necesita Rust (variante GNU) y MinGW-w64 en el PATH; los pasos están en el
+[README](README.md#compilar). Si al lado de esta carpeta existe `herramientas` (las herramientas comunes del autor), usa esas.
+Pruebas de solo lectura: `cargo test --release -- --nocapture`.

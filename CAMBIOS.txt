@@ -2,9 +2,14 @@ REGISTRO DE CAMBIOS - Barrendero
 ================================
 
 Cada cambio se apunta aquí, lo más nuevo arriba, y se sube a GitHub
-(github.com/Marietuno/barrendero, repositorio privado). Cada versión nueva
+(github.com/Marietuno/barrendero). Cada versión nueva
 tiene además su «release» en GitHub con estas notas y el Barrendero.exe.
 
+
+1.1.1 - 24/12/2026
+- Corregido: en Herramientas → «Anuncios de Windows» no se veía la lista, así que solo se podían quitar todos a la vez.
+- Barrendero pasa a ser público, con licencia GPL-3.0 y documentación en castellano e inglés.
+- Se puede compilar en cualquier PC con Rust y MinGW-w64, sin la carpeta «herramientas».
 
 1.1.0 - 24/12/2026
 Nuevo

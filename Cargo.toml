@@ -1,8 +1,10 @@
 [package]
 name = "barrendero"
-version = "1.1.0"
+version = "1.1.1"
 edition = "2021"
 description = "Barrendero: limpiador y optimizador de Windows, sin publicidad"
+license = "GPL-3.0-only"
+repository = "https://github.com/Marietuno/barrendero"
 build = "build.rs"
 
 [dependencies]

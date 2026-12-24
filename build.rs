@@ -3,7 +3,7 @@ include!("src/icon.rs");
 
 const MANIFEST: &str = r#"<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
-  <assemblyIdentity version="1.1.0.0" processorArchitecture="amd64" name="Barrendero" type="win32"/>
+  <assemblyIdentity version="1.1.1.0" processorArchitecture="amd64" name="Barrendero" type="win32"/>
   <description>Barrendero</description>
   <dependency>
     <dependentAssembly>
@@ -35,8 +35,8 @@ const MANIFEST: &str = r#"<?xml version="1.0" encoding="UTF-8" standalone="yes"?
 
 const VERSION_RC: &str = r#"
 1 VERSIONINFO
-FILEVERSION 1,1,0,0
-PRODUCTVERSION 1,1,0,0
+FILEVERSION 1,1,1,0
+PRODUCTVERSION 1,1,1,0
 BEGIN
   BLOCK "StringFileInfo"
   BEGIN
@@ -44,8 +44,8 @@ BEGIN
     BEGIN
       VALUE "FileDescription", "Barrendero"
       VALUE "ProductName", "Barrendero"
-      VALUE "FileVersion", "1.1.0"
-      VALUE "ProductVersion", "1.1.0"
+      VALUE "FileVersion", "1.1.1"
+      VALUE "ProductVersion", "1.1.1"
       VALUE "OriginalFilename", "Barrendero.exe"
     END
   END
