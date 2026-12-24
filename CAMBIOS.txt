@@ -1,0 +1,31 @@
+REGISTRO DE CAMBIOS - Barrendero
+================================
+
+Cada cambio se apunta aquí, lo más nuevo arriba, y se sube a GitHub
+(github.com/Marietuno/barrendero, repositorio privado). Cada versión nueva
+tiene además su «release» en GitHub con estas notas y el Barrendero.exe.
+
+
+1.1.0 - 24/12/2026
+Nuevo
+- Herramientas → «Espacio oculto» busca cosas grandes que la limpieza normal no ve: discos virtuales
+  (WSL, Docker, emuladores, máquinas virtuales), carpetas de compilación de Rust y de Node, extensiones
+  viejas de VS Code, restos atascados en la papelera y Windows Sandbox. Nada se borra solo.
+- Los discos virtuales de WSL se pueden compactar: devuelven el hueco a Windows sin perder nada.
+  Necesita un WSL reciente (si es antiguo: wsl --update).
+- Encuentra cachés grandes (más de 300 MB) de programas que Barrendero no conoce y enseña qué es lo que
+  más ocupa dentro.
+- Limpieza: sombreadores de cada juego y emulador, instaladores de NVIDIA y AMD, Gradle, Bun, Yarn, uv,
+  Cargo, Go, NuGet, Scoop, Unreal, Logitech G HUB, restos de actualizadores y cachés de aplicaciones
+  Electron. Vienen sin marcar.
+- Resumen: botón «Buscar espacio oculto».
+Cambiado
+- Vale para cualquier ordenador: pregunta a Windows cuál es su unidad y dónde están Escritorio y
+  Documentos (aunque estén en otro disco o en OneDrive), y encuentra los juegos de Riot en el disco que sea.
+- Busca en todos los discos fijos, como mucho 25 segundos por disco; si no da tiempo, lo avisa.
+- Avisa cuando algo está en OneDrive, porque al borrarlo desaparece también de la nube.
+- El .exe ya no lleva dentro las rutas del PC donde se compiló.
+
+1.0.0 - 25/11/2026
+- Primera versión: limpieza, registro, programas, inicio, duplicados, analizador de disco, discos
+  (salud, velocidad, recuperar archivos, clonar), limpieza programada y reparación.

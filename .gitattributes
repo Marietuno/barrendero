@@ -1,0 +1,6 @@
+# Guardar todos los archivos tal cual, sin convertir saltos de linea
+# (evita estropear PDF, DXF, G-code y ejemplos)
+* -text
+*.pdf binary
+*.png binary
+*.3ds binary

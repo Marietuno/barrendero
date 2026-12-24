@@ -1,0 +1,12 @@
+# Compilados (el .exe de cada versión se publica como Release en GitHub, no en el repositorio)
+target/
+*.exe
+*.pdb
+
+# Temporales de Windows y del editor
+*.tmp
+*.log
+*.bak
+Thumbs.db
+desktop.ini
+.claude/settings.local.json
