@@ -92,7 +92,10 @@ PC, but they only read.
 | [MANUAL.en.md](MANUAL.en.md) · [LEEME.md](LEEME.md) | Manual in English and in Spanish |
 | [CAMBIOS.txt](CAMBIOS.txt) | Changelog (in Spanish) |
 
-## License
+## Author and license
+
+Idea and author: **Mario Miras** ([@Marietuno](https://github.com/Marietuno)). Copyright © 2026 Mario Miras.
+If you reuse the code, keep the notice in [AUTHORS.md](AUTHORS.md).
 
 [GPL-3.0](LICENSE). You may use, study, change and share it for free; if you distribute a modified version, it must keep the same
 license and come with its source code. The libraries it includes and their licenses are listed in [LICENCIAS-TERCEROS.md](LICENCIAS-TERCEROS.md).

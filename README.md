@@ -91,7 +91,10 @@ examinan tu propio equipo, pero solo leen.
 | [LEEME.md](LEEME.md) · [MANUAL.en.md](MANUAL.en.md) | Manual en castellano y en inglés |
 | [CAMBIOS.txt](CAMBIOS.txt) | Cambios de cada versión |
 
-## Licencia
+## Autoría y licencia
+
+Idea y autor: **Mario Miras** ([@Marietuno](https://github.com/Marietuno)). Copyright © 2026 Mario Miras.
+Si reutilizas el código, conserva el aviso de [AUTHORS.md](AUTHORS.md).
 
 [GPL-3.0](LICENSE). Puedes usarlo, estudiarlo, modificarlo y compartirlo gratis; si repartes una versión modificada, tiene que
 llevar la misma licencia e ir con su código. Las bibliotecas que incluye y sus licencias están en [LICENCIAS-TERCEROS.md](LICENCIAS-TERCEROS.md).
